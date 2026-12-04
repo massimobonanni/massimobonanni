@@ -1,0 +1,19 @@
+name: Nuova contribuzione open source
+description: Proponi una contribuzione open source da aggiungere al README.
+body:
+  - type: markdown
+    attributes:
+      value: Dopo aver verificato la richiesta, un collaboratore del repository può aggiungere l'etichetta `new contribution` per avviare l'automazione.
+  - type: input
+    id: pull-request-url
+    attributes:
+      label: URL della pull request
+      description: Inserisci il link completo alla pull request su GitHub. Se non è ancora stata unita, l'agente richiederà conferma.
+      placeholder: https://github.com/owner/repository/pull/123
+    validations:
+      required: true
+  - type: textarea
+    id: contribution-description
+    attributes:
+      label: Descrizione della contribuzione
+      description: Facoltativa. Se non indicata, l'agente la ricava dalla pull request.

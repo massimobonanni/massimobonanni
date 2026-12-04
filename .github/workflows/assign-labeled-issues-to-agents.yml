@@ -8,7 +8,7 @@ permissions: {}
 
 jobs:
   assign-to-agent:
-    if: github.event.label.name == 'new session' || github.event.label.name == 'new certification'
+    if: github.event.label.name == 'new session' || github.event.label.name == 'new certification' || github.event.label.name == 'new contribution'
     runs-on: ubuntu-latest
     steps:
       - name: Verify labeler and assign Copilot
@@ -23,6 +23,7 @@ jobs:
             const agent = new Map([
               ['new session', 'session-page-creator'],
               ['new certification', 'certifications-updater'],
+              ['new contribution', 'contribution-adder'],
             ]).get(label);
 
             if (!agent) {
