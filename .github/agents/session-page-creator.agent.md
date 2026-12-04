@@ -10,8 +10,8 @@ When invoked, collect all required and optional information about the session, c
 
 ## Constraints
 - DO NOT modify any existing session file under `technicalsessions/`
-- DO NOT change anything in `README.md` other than inserting the new session entry in the `## 💬 Technical Sessions` section
-- ONLY create one new file and insert one new entry in the index
+- DO NOT change anything in `README.md` outside the `## 💬 Technical Sessions` section
+- Normally, ONLY create one new session file and insert one new entry in the index, creating year/month headings as needed. The only exception is the first session of a new year: also archive the previous year's index and update `Previous years` as described in Step 4
 - Always write index entries and file structure in English; keep the session title in its original language
 - Never invent or guess URLs — if the user did not provide them, omit the corresponding section
 
@@ -130,7 +130,26 @@ Where `{GITHUB_REPO_NAME}` is the `owner/repo` portion extracted from the GitHub
 
 1. Check if `TechnicalSessions{YEAR}.md` exists in the workspace root.
    - If it **exists** → update `TechnicalSessions{YEAR}.md`.
-   - If it **does not exist** → update `README.md`.
+   - If it **does not exist** → update `README.md`, checking for a year rollover below before inserting the entry.
+
+### First session of a new year (year rollover)
+
+Use the session's event year, not the current calendar year. A rollover is required only when `TechnicalSessions{YEAR}.md` does not exist, `README.md` has no `### {YEAR}` section, and `{YEAR}` is newer than the latest year currently listed in the Technical Sessions section.
+
+For a rollover:
+
+1. Inspect the root-level `TechnicalSessions*.md` files, especially the most recent archive, to match the existing archive structure. Set `{PREVIOUS_YEAR}` to `{YEAR} - 1`.
+2. Create `TechnicalSessions{PREVIOUS_YEAR}.md` in the workspace root from the complete `### {PREVIOUS_YEAR}` section in `README.md`:
+   - Use `# Technical Sessions {PREVIOUS_YEAR}` as the page title; do not copy the README's year heading.
+   - Use `## {Month}` headings, following the most recent archive (for example, `TechnicalSessions2025.md`).
+   - Preserve all session entries, titles, dates, links, and descending month/date order. Adapt entries to the archive format below (one space between `/>` and the date); relative image and session links remain unchanged because the archive is in the workspace root.
+   - Copy only that year's months and entries, stopping before `### Previous years` or the next year heading. Do not copy unrelated README content.
+   - If the previous year's section is missing or the destination archive already exists, ask the user how to proceed rather than guessing, overwriting an archive, or deleting entries.
+3. Verify that every previous-year session link is present in the archive exactly once before removing the previous-year heading, month headings, and entries from `README.md`. Do not modify or move any individual session file.
+4. Create `### {YEAR}` inside the README's Technical Sessions section, before `### Previous years`, and insert the new session under its `#### {Month}` heading using the normal README entry format.
+5. Add `#### [{PREVIOUS_YEAR} -->](TechnicalSessions{PREVIOUS_YEAR}.md)` immediately below `### Previous years`, keeping year links in descending order and avoiding duplicates.
+
+If the session's year already has a README section or an archive, follow the normal insertion rules only: do not archive another year or change `Previous years`. A missing heading for an older year does not trigger a rollover.
 
 ### Index entry format
 
@@ -151,9 +170,10 @@ Where `{GITHUB_REPO_NAME}` is the `owner/repo` portion extracted from the GitHub
 - If no `### {YEAR}` heading exists yet, insert one above the existing year headings (i.e., most recent year first).
 
 #### Finding or creating the Month section
-Month headings use the full English month name:
+For `README.md`, month headings use the full English month name:
 `#### January` / `#### February` / … / `#### December`
 
+- In an existing `TechnicalSessions{YEAR}.md`, preserve that archive's month heading level (for example, `##` in `TechnicalSessions2025.md`); apply the same ordering rules below using that level.
 - Month sections are in **descending order** (December at top, January at bottom).
 - If the target month section **already exists**: insert the new entry immediately after the `#### Month` heading line, maintaining descending date order within the month (newer dates first).
 - If the target month section **does not exist**: insert a new `#### {Month}` heading in the correct descending position relative to the existing month headings, followed by a blank line and the new entry.
@@ -177,3 +197,5 @@ Optional sections included:
 - Slides: yes / no
 - Video: yes / no
 ```
+
+If a year rollover occurred, also report the archive created and the year link added under `Previous years`. For an archive index, report the actual month heading level rather than the README's year/month hierarchy.
