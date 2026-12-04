@@ -38,6 +38,22 @@ I'm passionate about LEGO, reading, and dogs!!
 
 ----
 
+## <img width="25" src="images/open-source-collaboration.svg" alt="" style="vertical-align:middle"/> Open Source Contributions
+
+### [<img width="25" src="images/github.svg" alt="" style="vertical-align:middle"/> github/awesome-copilot](https://github.com/github/awesome-copilot)
+
+[<img width="25" src="images/open-source-contribution.svg" alt="" style="vertical-align:middle"/> #2584 - Added a Copilot skill for building .NET CLIs with System.CommandLine.](https://github.com/github/awesome-copilot/pull/2584)
+
+[<img width="25" src="images/open-source-contribution.svg" alt="" style="vertical-align:middle"/> #2549 - Added a Copilot skill for Azure Developer CLI (`azd`) best practices.](https://github.com/github/awesome-copilot/pull/2549)
+
+### [<img width="25" src="images/github.svg" alt="" style="vertical-align:middle"/> Azure/awesome-azd](https://github.com/Azure/awesome-azd)
+
+[<img width="25" src="images/open-source-contribution.svg" alt="" style="vertical-align:middle"/> #1024 - Added an `azd` template for semantic text search using Microsoft Foundry embeddings and Azure PostgreSQL with pgvector.](https://github.com/Azure/awesome-azd/pull/1024)
+
+[<img width="25" src="images/open-source-contribution.svg" alt="" style="vertical-align:middle"/> #807 - Added an `azd` template for a ToDo app using Razor Pages, Azure Functions, and Table Storage with managed identity.](https://github.com/Azure/awesome-azd/pull/807)
+
+----
+
 ## 💬 Technical Sessions
 
 ### 2026

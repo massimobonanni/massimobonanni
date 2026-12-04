@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+  <title>Open-source contribution</title>
+  <g stroke="#414651" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.5 5.2V20.1M6.5 16.4C6.5 12.4 9.5 10.5 13.3 10.5H17.9"/>
+    <circle cx="6.5" cy="5.2" r="2.65" fill="#FFFFFF"/>
+    <circle cx="6.5" cy="20.1" r="2.65" fill="#FFFFFF"/>
+    <circle cx="17.9" cy="10.5" r="2.65" fill="#FFFFFF"/>
+  </g>
+  <circle cx="15" cy="19" r="4.65" fill="#0969E8"/>
+  <path d="M12.5 19H17.5M15 16.5V21.5" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round"/>
+</svg>
