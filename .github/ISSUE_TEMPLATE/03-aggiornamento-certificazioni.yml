@@ -1,10 +1,11 @@
 name: Aggiornamento certificazioni
 description: Richiedi di aggiungere al sito le nuove certificazioni presenti nel transcript Microsoft Learn.
 title: Aggiornamento delle certificazioni
+labels: ["new certification"]
 body:
   - type: markdown
     attributes:
-      value: L'agente usa il transcript Microsoft Learn già configurato. Dopo aver verificato la richiesta, un collaboratore del repository può aggiungere l'etichetta `new certification` per avviare l'automazione.
+      value: L'agente usa il transcript Microsoft Learn già configurato. L'etichetta `new certification` viene aggiunta automaticamente.
   - type: checkboxes
     id: update-request
     attributes:

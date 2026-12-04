@@ -1,9 +1,10 @@
 name: Nuova sessione
 description: Proponi una nuova sessione tecnica da aggiungere al sito.
+labels: ["new session"]
 body:
   - type: markdown
     attributes:
-      value: Compila i dati della sessione. Dopo aver verificato i dettagli, un collaboratore del repository può aggiungere l'etichetta `session` per avviare l'automazione.
+      value: Compila i dati della sessione. L'etichetta `new session` viene aggiunta automaticamente.
   - type: input
     id: event-date
     attributes:

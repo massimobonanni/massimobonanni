@@ -1,9 +1,10 @@
 name: Nuova contribuzione open source
 description: Proponi una contribuzione open source da aggiungere al README.
+labels: ["new contribution"]
 body:
   - type: markdown
     attributes:
-      value: Dopo aver verificato la richiesta, un collaboratore del repository può aggiungere l'etichetta `new contribution` per avviare l'automazione.
+      value: L'etichetta `new contribution` viene aggiunta automaticamente.
   - type: input
     id: pull-request-url
     attributes:
