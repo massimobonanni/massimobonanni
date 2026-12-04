@@ -58,6 +58,10 @@ I'm passionate about LEGO, reading, and dogs!!
 
 ### 2026
 
+#### December
+
+[<img width="25" src="images/technicalsessions.svg" style="vertical-align:middle"/>04/12/2026 - .NET Conference 2026 Milano - Un protocollo per connetterli tutti: MCP incontra .NET](technicalsessions/2026/20261204.md)
+
 #### November
 
 [<img width="25" src="images/technicalsessions.svg" style="vertical-align:middle"/>24/11/2026 - WPC 2026 Assago (MI) - MCP: l'USB-C dell'AI — quando gli agenti smettono di parlare e iniziano a fare](technicalsessions/2026/20261124.md)
